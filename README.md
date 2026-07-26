@@ -1,25 +1,40 @@
+# Beyond Limits: Biomes & Dimensions
 
-Installation information
-=======
+![Minecraft Version](https://img.shields.io/badge/Minecraft-1.21.1-green?style=flat-square) ![Loader](https://img.shields.io/badge/Loader-NeoForge-orange?style=flat-square)
 
-This template repository can be directly cloned to get you started with a new
-mod. Simply create a new repository cloned from this one, by following the
-instructions provided by [GitHub](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template).
+**Beyond Limits: Biomes & Dimensions** is the foundational core mod that enriches your Minecraft world with immersive new biomes, unique creature species, and a fresh palette of aesthetic building materials.
 
-Once you have your clone, simply open the repository in the IDE of your choice. The usual recommendation for an IDE is either IntelliJ IDEA or Eclipse.
+This project is designed for **Minecraft 1.21.1 on NeoForge**.
 
-If at any point you are missing libraries in your IDE, or you've run into problems you can
-run `gradlew --refresh-dependencies` to refresh the local cache. `gradlew clean` to reset everything 
-{this does not affect your code} and then start the process again.
+## 🛠 Features
 
-Mapping Names:
-============
-By default, the MDK is configured to use the official mapping names from Mojang for methods and fields 
-in the Minecraft codebase. These names are covered by a specific license. All modders should be aware of this
-license. For the latest license text, refer to the mapping file itself, or the reference copy here:
-https://github.com/NeoForged/NeoForm/blob/main/Mojang.md
+### 🌲 Immersive Custom Biomes
+Explore brand-new landscapes designed to expand the natural variety of the world.
+*   **Unique Vegetation:** Discover new flora, trees, and environmental details native to these areas.
+*   **Atmospheric Generation:** Enjoy custom-tailored weather, foliage colors, and terrain shapes.
 
-Additional Resources: 
-==========
-Community Documentation: https://docs.neoforged.net/  
-NeoForged Discord: https://discord.neoforged.net/
+### 🐾 New Species (Mobs)
+Encounter distinct creatures and entities that call these new biomes home.
+*   **Diverse Behaviors:** Interact with unique wildlife, each featuring custom models, textures, and survival behaviors.
+*   **Atmospheric Integration:** Mobs are fully integrated into the biome ecology, spawning naturally within their respective habitats.
+
+### 🧱 Aesthetic Building Blocks
+Expand your build palette with brand-new materials.
+*   **Custom Wood & Stone:** Harvest unique resources native to the new biomes to craft decorative blocks.
+*   **Versatile Styles:** Perfect for players looking to construct thematic structures with completely new textures and colors.
+
+## 📥 Installation
+
+1.  Install **[Minecraft 1.21.1](https://www.minecraft.net/)**.
+2.  Install the latest compatible version of the **[NeoForge](https://neoforged.net/)** installer.
+3.  Download and place the **Beyond Limits: Biomes & Dimensions** jar file into your `mods` folder.
+
+## 📜 Credits
+
+*   Developed and designed by **SerJoG**.
+
+## ⚖️ License
+
+This project is licensed under the **GNU Lesser General Public License v2.1 (LGPL-2.1)**.
+
+You may copy, distribute, and modify the software as long as you track changes/dates in source files. Any modifications to or software including (via compiler) LGPL-licensed code must also be made available under the LGPL-2.1 terms.
