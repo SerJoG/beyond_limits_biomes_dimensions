@@ -2,10 +2,11 @@
 name: "Feature request (Dimension) \U0001F3A8"
 about: Suggest a new dimension.
 title: "[Feature] [Dimension]"
-labels: feature, ui/ux, dimension
+labels: Dimension, feature, ui/ux
 assignees: SerJoG
 
 ---
+
 ### 🎯 Objective
 *Describe the environmental goal. What is the "vibe," climate, or aesthetic purpose of this biome/dimension? (e.g., "A frozen wasteland dimension with low gravity"). Focus on the artistic and atmospheric intent.*
 

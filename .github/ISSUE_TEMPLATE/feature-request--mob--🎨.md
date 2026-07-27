@@ -2,7 +2,7 @@
 name: "Feature request (Mob) \U0001F3A8"
 about: Suggest a new mob.
 title: "[Feature] [Mobs]"
-labels: feature, ui/ux, mob
+labels: feature, Mob, ui/ux
 assignees: SerJoG
 
 ---

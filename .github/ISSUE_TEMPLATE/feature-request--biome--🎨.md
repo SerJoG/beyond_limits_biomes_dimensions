@@ -1,11 +1,12 @@
 ---
-name: "Feature request (Style/Visuals) \U0001F3A8"
+name: "Feature request (Biome) \U0001F3A8"
 about: Suggest a visual improvement, new model, or aesthetic addition.
-title: "[Feature] [Style]"
-labels: feature, ui/ux, biome
+title: "[Feature] [Biome]"
+labels: Biome, feature, ui/ux
 assignees: SerJoG
 
 ---
+
 ### 🎯 Objective
 *Describe the environmental goal. What is the "vibe," climate, or aesthetic purpose of this biome/dimension? (e.g., "An eerie, bioluminescent forest with purple fog"). Focus on the artistic and atmospheric intent.*
 
